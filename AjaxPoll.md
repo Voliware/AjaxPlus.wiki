@@ -1,4 +1,4 @@
-Are we there yet?
+# Are we there yet?
 
 Like an annoying child, `AjaxPoll` will ask the same question indefinitely, unless you give it rules. `AjaxPoll` is great when trying obtain the result of an operation, and only one result is considered valid. `AjaxPoll` is an `AjaxModule` extension that only emits `done` if the data it received satisfies some condition, and only emits `fail` if it has given up.
 
