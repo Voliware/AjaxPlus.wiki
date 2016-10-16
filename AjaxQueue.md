@@ -1,4 +1,4 @@
-No budding.
+# No budding.
 
 When you need your requests to go in order, you use `AjaxQueue`. 
 
