@@ -1,6 +1,4 @@
-I need data.
-I need data..
-I need data...
+# Give me Data or Give me Death
 
 If your web app talks like this, it might also need an `AjaxModule`. This simple little module will make requests to the backend at a defined interval. It is easily extendable, and recommended to do so. 
 
