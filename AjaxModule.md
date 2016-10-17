@@ -1,6 +1,6 @@
-# Give me Data or Give me Death
+# Give Me Data or Give Me Death
 
-If your web app talks like this, it might also need an `AjaxModule`. This simple little module will make requests to the backend at a defined interval. It is easily extendable, and recommended to do so. 
+If your web app talks like this, it might need an `AjaxModule`. This simple little module will make requests to the backend at a defined interval. It is easily extendable, and recommended to do so. 
 
 If used as a simple object, your app can listen to the same-named `jQuery` AJAX events, `done`, `fail`, and `always`.
 ```js
