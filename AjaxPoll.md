@@ -8,12 +8,14 @@ var poll = new AjaxPoll({
     maxFails : 100,
     expectation : 1,
     // all AjaxModule options inherited
-   request : Server.didLeafsWin,
-   interval : 25000
+    request : Server.didLeafsWin,
+    interval : 25000
 })
+// done event fires if data = expectation (1)
 .on('done', function(data){
    app.joinBandwagon(data);
 })
+// fail event fires if maxPolls or maxFails is reached
 .on('fail', function(){
    app.rebuildTeam(true);
 })
