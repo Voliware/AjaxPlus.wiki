@@ -38,7 +38,7 @@ class ScoreBoard extends AjaxModule {
    }
 
    _processData(data){
-      this._processedData = super._process(data);
+      this._processedData = super._processData(data);
       this._processedData.mapleLeafs += 2;
       this._processedData.habs = 0;
       return this;
