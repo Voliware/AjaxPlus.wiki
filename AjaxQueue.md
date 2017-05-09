@@ -4,9 +4,10 @@ When you need your requests to go in order, you use `AjaxQueue`.
 
 ```js
 // create a queue that only allows
-// 25 requests to be enqueued
+// 25 requests to be enqueued and only one to be active
 var queue = new AjaxQueue({
-   size : 25
+   size : 25,
+   activeRequestLimit : 1
 })
 .enqueue(Server.requestOne, Server.requestTwo)
 .enqueue([requests]);
