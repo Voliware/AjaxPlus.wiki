@@ -33,16 +33,15 @@ class ScoreBoard extends AjaxModule {
 
    // done callback
    _done(data){
-      var scoreData = this._processData(data);
-      this.displayBoard.render(scoreData);
+      // data will always be processed by _cacheData and _processData
+      this.displayBoard.render(this._processedData);
    }
 
-   // raw data is always saved to _cachedData
-   // just in case the original data needs to be used
    _processData(data){
-      data.mapleLeafs += 2;
-      data.habs = 0;
-      return data;
+      this._processedData = super._process(data);
+      this._processedData.mapleLeafs += 2;
+      this._processedData.habs = 0;
+      return this;
    }
 }
 ```
